@@ -1,0 +1,13 @@
+# Optical Bell Measurement Error
+
+A uniformly random dual-rail Bell pair must receive one of four labels on every record. One static passive unitary, exactly N supplied auxiliary photons, vacuum ports and ideal number-resolving detection are allowed. The optimum average wrong-label probability is of order N^(-2).
+
+- Story and finite budgets: README.md, science/README.md.
+- Operational definition, independent sources and scope: science/model.md.
+- How to implement the Walsh network and decode collisions: science/analyzer.md. The worked example uses six auxiliary photons. Supply synthesis is outside the circuit cost.
+- Exact lower bound with separate H and V rails: science/sectors.md. Equality at a subsequence of budgets does not fix the unrestricted prefactor.
+- Arbitrary passive mixing and the distinct rejection score: science/witness.md.
+- Why blocks of at most k photons force error at least of order 1/(Nk): science/blocks.md. The final section bounds loss on the auxiliaries only.
+- Learn the conventions and follow the full argument: learning/ANCHOR.md, learning/MILESTONES.md. Translate the Bell names in the review before using its formulas.
+- Comparison and bibliography: references/RELATED_WORK.md, references/sources.bib.
+- Reproduction: verification/README.md, then python3 verification/check.py from the repository root.
